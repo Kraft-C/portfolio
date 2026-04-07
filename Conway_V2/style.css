@@ -1,0 +1,66 @@
+/*******************************************/
+/* Jeu De La Vie : John Horton Conway      */
+/* Edite par     : KRAFT-VALENTIN Clément  */
+/* Version       : 2                       */
+/*******************************************/
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 280px;
+  padding: 20px;
+  background: #1e293b;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+input,
+select {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+}
+
+canvas {
+  flex: 1;
+  background: #0b1220;
+  cursor: grab;
+}
+
+canvas:active {
+  cursor: grabbing;
+}

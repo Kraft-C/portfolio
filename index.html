@@ -1,594 +1,1124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Clément KRAFT-VALENTIN | Portfolio BTS SIO SLAM</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
-</head>
-<body>
-
-<!-- ═══════════════ NAV ═══════════════ -->
-<nav>
-  <div class="nav-monogram">CK</div>
-  <ul class="nav-links">
-    <li><a href="#about">À propos</a></li>
-    <li><a href="#parcours">Parcours</a></li>
-    <li><a href="#stages">Stages</a></li>
-    <li><a href="#projets">Projets</a></li>
-    <li><a href="#competences">Compétences</a></li>
-    <li><a href="#veille">Veille</a></li>
-  </ul>
-  <div class="nav-right">
-    <a href="CV-Kraft-Valentin-Clement.pdf" download class="nav-cv">📄 CV</a>
-    <a href="#contact" class="nav-contact">Contact</a>
-  </div>
-</nav>
-
-<!-- ═══════════════ HERO ═══════════════ -->
-<section id="hero">
-  <div class="hero-geo"></div>
-  <div class="hero-left">
-    <div class="hero-eyebrow">BTS SIO · Option SLAM · Melun</div>
-    <h1 class="hero-name">Clément<br><em>KRAFT‑VALENTIN</em></h1>
-    <p class="hero-tagline">Étudiant en développement logiciel, passionné par la création<br>d'applications <strong>concrètes et bien pensées.</strong></p>
-    <div class="hero-pills">
-      <span class="pill">PHP</span>
-      <span class="pill">Python</span>
-      <span class="pill">Kotlin</span>
-      <span class="pill">SQL</span>
-      <span class="pill">HTML / CSS</span>
-      <span class="pill">PowerShell</span>
-    </div>
-    <div class="hero-cta">
-      <a href="#projets" class="btn btn-main">
-        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-        Voir les projets
-      </a>
-      <a href="CV-Kraft-Valentin-Clement.pdf" download class="btn btn-ghost">
-        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        Télécharger mon CV
-      </a>
-      <a href="https://github.com/Kraft-C" target="_blank" class="btn btn-ghost">
-        <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.8-.26.8-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23A11.5 11.5 0 0 1 12 5.8c1.02.005 2.05.14 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.7.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
-        GitHub
-      </a>
-    </div>
-  </div>
-
-  <div class="hero-card reveal">
-    <div class="hero-card-label">En bref</div>
-    <div class="hc-row">
-      <div class="hc-row-left"><div class="hc-icon">🎓</div><div><div class="hc-title">BTS SIO SLAM</div><div class="hc-sub">Lycée Léonard de Vinci, Melun</div></div></div>
-      <span class="hc-badge">2ème année</span>
-    </div>
-    <div class="hc-row">
-      <div class="hc-row-left"><div class="hc-icon">🏛️</div><div><div class="hc-title">2 stages BTS réalisés</div><div class="hc-sub">Préfecture de Seine-et-Marne</div></div></div>
-    </div>
-    <div class="hc-row">
-      <div class="hc-row-left"><div class="hc-icon">💻</div><div><div class="hc-title">6 technologies</div><div class="hc-sub">PHP · Python · Kotlin · SQL · HTML/CSS · PowerShell</div></div></div>
-    </div>
-    <div class="hc-row">
-      <div class="hc-row-left"><div class="hc-icon">🌍</div><div><div class="hc-title">Langues</div><div class="hc-sub">Français natif · Anglais B2-C1</div></div></div>
-    </div>
-    <div class="hc-row">
-      <div class="hc-row-left"><div class="hc-icon">📍</div><div><div class="hc-title">Châteaubleau, 77130</div><div class="hc-sub">07 78 56 01 56 · clementkraft77160@gmail.com</div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ A PROPOS ═══════════════ -->
-<section id="about">
-  <div class="sec-head">
-    <div class="sec-kicker"><span></span>Présentation</div>
-    <h2 class="sec-title">À propos <em>de moi</em></h2>
-  </div>
-  <div class="about-wrapper">
-    <div>
-      <div class="about-body">
-        <p>Je suis <strong>Clément KRAFT-VALENTIN</strong>, étudiant en <strong>BTS SIO option SLAM</strong> au lycée Léonard de Vinci de Melun. Le travail m'intéresse profondément et je cherche à avoir de multiples expériences professionnelles dans plusieurs domaines.</p>
-        <p>Le sport, la musique et mon projet professionnel représentent une grande source de motivation. Mes deux stages à la <strong>Préfecture de Seine-et-Marne</strong> — notamment la mise en place d'un Active Directory sous Windows Server 2022 avec gestion automatisée en PowerShell — m'ont permis de travailler au sein d'un service informatique d'État aux côtés d'ingénieurs.</p>
-        <p>Curieux, adaptable et pédagogue, je m'investis aussi en dehors du numérique : BAFA obtenu, animateur et encadrant SNU.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clément KRAFT-VALENTIN | Portfolio BTS SIO SLAM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- ═══ NAV ═══ -->
+    <nav>
+      <div class="nav-monogram">CK</div>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#stages">Stages</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#veille">Veille</a></li>
+      </ul>
+      <div class="nav-right">
+        <a
+          href="CV-Kraft-Valentin-Clement.pdf"
+          target="_blank"
+          rel="noopener"
+          class="nav-cv"
+          >📄 CV</a
+        >
+        <a href="#contact" class="nav-contact">Contact</a>
       </div>
-      <div class="about-numbers">
-        <div class="num-box"><div class="num-val">2</div><div class="num-label">Stages BTS</div></div>
-        <div class="num-box"><div class="num-val">6+</div><div class="num-label">Technologies</div></div>
-        <div class="num-box"><div class="num-val">B2/C1</div><div class="num-label">Niveau Anglais</div></div>
-        <div class="num-box"><div class="num-val">SLAM</div><div class="num-label">Option BTS</div></div>
-      </div>
+    </nav>
 
-      <!-- Soft skills -->
-      <div class="softskills">
-        <div class="ss-title">Qualités personnelles</div>
-        <div class="ss-grid">
-          <div class="ss-item">🔄 Adaptabilité</div>
-          <div class="ss-item">🤝 Travail en équipe</div>
-          <div class="ss-item">⚡ Dynamisme</div>
-          <div class="ss-item">💬 Communication</div>
-          <div class="ss-item">🧑‍🏫 Pédagogie</div>
-          <div class="ss-item">🎯 Motivation</div>
+    <!-- ═══ HERO ═══ -->
+    <section id="hero">
+      <div class="hero-geo"></div>
+      <div class="hero-left">
+        <div class="hero-eyebrow">BTS SIO · Option SLAM · Melun</div>
+        <h1 class="hero-name">Clément<br /><em>KRAFT‑VALENTIN</em></h1>
+        <p class="hero-tagline">
+          Étudiant en développement logiciel, passionné par la création<br />d'applications
+          <strong>concrètes et bien pensées.</strong>
+        </p>
+        <div class="hero-pills">
+          <span class="pill">PHP</span>
+          <span class="pill">Python</span>
+          <span class="pill">Kotlin</span>
+          <span class="pill">SQL</span>
+          <span class="pill">HTML / CSS</span>
+          <span class="pill">PowerShell</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#projets" class="btn btn-main">
+            <svg
+              width="15"
+              height="15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              viewBox="0 0 24 24"
+            >
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+            Voir les projets
+          </a>
+          <a
+            href="CV-Kraft-Valentin-Clement.pdf"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-ghost"
+          >
+            <svg
+              width="15"
+              height="15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Télécharger mon CV
+          </a>
+          <a
+            href="https://github.com/Kraft-C"
+            target="_blank"
+            class="btn btn-ghost"
+          >
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.8-.26.8-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23A11.5 11.5 0 0 1 12 5.8c1.02.005 2.05.14 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.7.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
         </div>
       </div>
-    </div>
 
-    <div class="bts-block reveal">
-      <div class="bts-top">
-        <h3>Ma Formation · BTS SIO</h3>
-        <p>Le BTS Services Informatiques aux Organisations forme des techniciens capables de concevoir et gérer des solutions informatiques au sein des organisations.</p>
-      </div>
-      <div class="bts-options">
-        <div class="bts-opt">
-          <span class="bts-opt-tag">Autre option</span>
-          <h4>SISR</h4>
-          <p>Systèmes &amp; Réseaux</p>
-          <ul>
-            <li>Administration réseau</li>
-            <li>Cybersécurité</li>
-            <li>Virtualisation</li>
-            <li>Support</li>
-          </ul>
-        </div>
-        <div class="bts-opt active">
-          <span class="bts-opt-tag">Mon choix ✓</span>
-          <h4>SLAM</h4>
-          <p>Développement applicatif</p>
-          <ul>
-            <li>Développement d'apps</li>
-            <li>Bases de données</li>
-            <li>POO &amp; algorithmique</li>
-            <li>Gestion de projets</li>
-          </ul>
-        </div>
-      </div>
-      <div class="bts-bottom">
-        <strong>Pourquoi SLAM ?</strong> — Cette option correspond à mon envie de créer. Elle me permet de concevoir des projets personnels et professionnels concrets, en alliant logique et créativité.
-      </div>
-
-      <!-- Certifications -->
-      <div class="certifs">
-        <div class="certif-label">Certifications &amp; Diplômes</div>
-        <div class="certif-list">
-          <span class="certif">🎓 Baccalauréat STI2D</span>
-          <span class="certif">🏅 Certification PIX</span>
-          <span class="certif">🚗 ASSR 1 &amp; 2</span>
-          <span class="certif">🩺 PCS</span>
-          <span class="certif">🩺 SST </span>
-          <span class="certif">🏕️ BAFA complet</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ PARCOURS ═══════════════ -->
-<section id="parcours">
-  <div class="sec-head">
-    <div class="sec-kicker"><span></span>Chronologie</div>
-    <h2 class="sec-title">Mon <em>Parcours</em></h2>
-  </div>
-  <div class="timeline-wrap">
-    <div class="tl-years">
-      <div class="tl-year-item active"><div class="tl-year-num">2021</div><div class="tl-year-lbl">Stage 3ème</div></div>
-      <div class="tl-year-item active"><div class="tl-year-num">2023</div><div class="tl-year-lbl">BAFA + BTS</div></div>
-      <div class="tl-year-item active"><div class="tl-year-num">2024</div><div class="tl-year-lbl">Bac + Animateur</div></div>
-      <div class="tl-year-item active"><div class="tl-year-num">2025</div><div class="tl-year-lbl">Stages + PMG</div></div>
-      <div class="tl-year-item active"><div class="tl-year-num">2026</div><div class="tl-year-lbl">Fin BTS</div></div>
-    </div>
-    <div class="tl-content">
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip formation">Formation</span>
-        <h3>🏫 Collège Lelorgne-de-Savigny &amp; Lycée Les Pannevelles — Provins</h3>
-        <p>Scolarité au collège et au lycée à Provins. Obtention du Brevet des collèges.</p>
-      </div>
-
-      <div class="tl-entry stage">
-        <div class="tl-dot"></div>
-        <span class="tl-chip stage-chip">Stage 3ème</span>
-        <h3>🏛️ Janvier 2021 — Stage de 3ème · Préfecture de Seine-et-Marne</h3>
-        <p>Stage à la direction du numérique : découverte de l'environnement informatique professionnel et aide à la préparation des ordinateurs pour les agents de la préfecture. Premier contact avec le monde de l'informatique en milieu institutionnel.</p>
-      </div>
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip formation">Formation</span>
-        <h3>🎓 Juin 2024 — Baccalauréat STI2D · Lycée Les Pannevelles, Provins</h3>
-        <p>Baccalauréat technologique Sciences &amp; Technologies de l'Industrie et du Développement Durable, spécialité Architecture &amp; Construction. Rigueur technique et méthode de conception appliquées.</p>
-      </div>
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip perso">Engagement</span>
-        <h3>🏕️ Octobre 2023 &amp; Février 2025 — BAFA complet · La Ligue de l'Enseignement</h3>
-        <p>Formation générale (8 jours) puis approfondissement. Préparation d'animations pour enfants, travail en équipe, sens de l'organisation et de la pédagogie renforcés.</p>
-      </div>
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip perso">Expérience</span>
-        <h3>🌞 Juillet–Août 2024 — Animateur · Centre de loisirs SLV, Provins</h3>
-        <p>Animation auprès d'enfants lors des vacances d'été. Gestion de groupes, conception d'activités, communication et responsabilité au quotidien.</p>
-      </div>
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip formation">Formation</span>
-        <h3>💻 Septembre 2023 — 1ère année BTS SIO SLAM · Lycée Léonard de Vinci, Melun</h3>
-        <p>Découverte du développement logiciel, des bases de données et de la POO. Premiers projets en PHP, HTML/CSS et SQL.</p>
-      </div>
-
-      <div class="tl-entry stage">
-        <div class="tl-dot"></div>
-        <span class="tl-chip stage-chip">Stage BTS 1</span>
-        <h3>🏛️ 19 mai – 27 juin 2025 — Stage 1ère année · Préfecture de Melun</h3>
-        <p>Service informatique (côté infrastructure), au sein d'une équipe d'ingénieurs. Montage d'une VM Windows Server 2022, création et administration d'un Active Directory, développement d'un script PowerShell de gestion automatisée des agents.</p>
-        <a href="#" class="tl-stage-link soon">📄 Rapport à ajouter</a>
-      </div>
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip perso">Engagement</span>
-        <h3>🪖 Juillet 2025 — PMG · Préparation Militaire de la Gendarmerie, Beynes</h3>
-        <p>Préparation militaire de la Gendarmerie Nationale. Discipline, cohésion de groupe, gestion du stress et dépassement de soi dans un cadre exigeant.</p>
-      </div>
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip perso">Engagement</span>
-        <h3>🏳️ Novembre 2025 — Encadrant SNU · Maisons-Alfort</h3>
-        <p>Encadrement de jeunes dans le cadre du Service National Universel. Rôle de responsabilité, sens de la pédagogie et de l'organisation.</p>
-      </div>
-
-      <div class="tl-entry">
-        <div class="tl-dot"></div>
-        <span class="tl-chip formation">Formation</span>
-        <h3>💻 Septembre 2024 — 2ème année BTS SIO SLAM</h3>
-        <p>Approfondissement sur des projets plus ambitieux. Montée en compétences sur Kotlin et Python. Préparation aux épreuves E4, E5 et E6.</p>
-      </div>
-
-      <div class="tl-entry stage">
-        <div class="tl-dot"></div>
-        <span class="tl-chip stage-chip">Stage BTS 2</span>
-        <h3>🏛️ 5 janvier – 13 février 2026 — Stage 2ème année · Préfecture de Melun</h3>
-        <p>Retour au service informatique de la Préfecture de Melun. Poursuite des travaux sur l'infrastructure, approfondissement des compétences en administration système et scripting.</p>
-        <a href="#" class="tl-stage-link soon">📄 Rapport à ajouter</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ STAGES ═══════════════ -->
-<section id="stages">
-  <div class="sec-head">
-    <div class="sec-kicker"><span></span>Expériences professionnelles</div>
-    <h2 class="sec-title">Mes <em>Stages</em></h2>
-    <p class="sec-desc">Deux stages effectués au service informatique de la Préfecture de Melun, au sein d'une équipe d'ingénieurs infrastructure.</p>
-  </div>
-  <div class="stages-grid">
-
-    <div class="stage-card reveal">
-      <div class="stage-header">
-        <div class="stage-num">Stage 1 · 1ère année BTS SIO</div>
-        <h3>🏛️ Préfecture de Seine-et-Marne — Melun</h3>
-        <div class="stage-date">19 mai 2025 → 27 juin 2025 · 6 semaines</div>
-      </div>
-      <div class="stage-body">
-        <p>Intégré au service informatique côté infrastructure, aux côtés d'ingénieurs système. Mission principale : conception et déploiement d'un environnement Windows Server pour la gestion des agents de la préfecture.</p>
-        <div class="stage-missions">
-          <div class="mission">Montage et configuration d'une machine virtuelle Windows Server 2022</div>
-          <div class="mission">Création et administration d'un Active Directory (AD DS)</div>
-          <div class="mission">Développement d'un script PowerShell d'automatisation de la gestion des comptes agents</div>
-          <div class="mission">Travail en équipe avec des ingénieurs infrastructure</div>
-        </div>
-        <div class="stage-tags">
-          <span class="stag">Windows Server 2022</span>
-          <span class="stag">Active Directory</span>
-          <span class="stag">PowerShell</span>
-          <span class="stag">Virtualisation</span>
-        </div>
-      </div>
-      <div class="stage-footer">
-        <a href="#" class="dl-btn soon">📄 Rapport de stage à ajouter</a>
-      </div>
-    </div>
-
-    <div class="stage-card reveal">
-      <div class="stage-header">
-        <div class="stage-num">Stage 2 · 2ème année BTS SIO</div>
-        <h3>🏛️ Préfecture de Seine-et-Marne — Melun</h3>
-        <div class="stage-date">5 janvier 2026 → 13 février 2026 · 6 semaines</div>
-      </div>
-      <div class="stage-body">
-        <p>Retour au service informatique de la Préfecture de Melun. Poursuite des travaux d'infrastructure et approfondissement des compétences en administration système, scripting et gestion de l'environnement réseau de l'administration.</p>
-        <div class="stage-missions">
-          <div class="mission">Mission 1 — à compléter avec ton rapport</div>
-          <div class="mission">Mission 2 — à compléter avec ton rapport</div>
-          <div class="mission">Mission 3 — à compléter avec ton rapport</div>
-        </div>
-        <div class="stage-tags">
-          <span class="stag">Infrastructure</span>
-          <span class="stag">Administration système</span>
-          <span class="stag">PowerShell</span>
-        </div>
-      </div>
-      <div class="stage-footer">
-        <a href="#" class="dl-btn soon">📄 Rapport de stage à ajouter</a>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Stage 3ème bonus -->
-  <div class="stage-bonus reveal">
-    <div class="bonus-icon">⭐</div>
-    <div>
-      <div class="bonus-label">Bonus — Stage de 3ème · Janvier 2021</div>
-      <div class="bonus-text">Préfecture de Seine-et-Marne · Direction du numérique — Découverte de l'environnement informatique professionnel, aide à la préparation des postes pour les agents. Premier contact avec le monde de l'IT institutionnel.</div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ PROJETS ═══════════════ -->
-<section id="projets">
-  <div class="sec-head">
-    <div class="sec-kicker"><span></span>Réalisations</div>
-    <h2 class="sec-title">Mes <em>Projets</em></h2>
-    <p class="sec-desc">Projets réalisés en BTS et en dehors. Les cartes en pointillés sont à compléter avec tes réalisations.</p>
-  </div>
-  <div class="bento">
-    <div class="bento-card wide todo">
-      <span class="card-context">BTS SIO</span>
-      <div class="card-emoji">📁</div>
-      <h3>Projet 1 — À ajouter</h3>
-      <p>Décris ton projet ici : objectif, fonctionnement, ce que tu as appris. Carte large = ton projet principal.</p>
-      <div class="card-tags"><span class="ctag">PHP</span><span class="ctag">SQL</span><span class="ctag">HTML/CSS</span></div>
-      <a href="#" class="card-link">Voir sur GitHub →</a>
-    </div>
-    <div class="bento-card mid todo">
-      <span class="card-context">Perso</span>
-      <div class="card-emoji">🐍</div>
-      <h3>Projet 2 — À ajouter</h3>
-      <p>Courte description de ce projet.</p>
-      <div class="card-tags"><span class="ctag">Python</span></div>
-      <a href="#" class="card-link">GitHub →</a>
-    </div>
-    <div class="bento-card third todo">
-      <span class="card-context">BTS SIO</span>
-      <div class="card-emoji">📱</div>
-      <h3>Projet 3 — À ajouter</h3>
-      <p>Courte description.</p>
-      <div class="card-tags"><span class="ctag r">Kotlin</span></div>
-      <a href="#" class="card-link">GitHub →</a>
-    </div>
-    <div class="bento-card third todo">
-      <span class="card-context">BTS SIO</span>
-      <div class="card-emoji">🌐</div>
-      <h3>Projet 4 — À ajouter</h3>
-      <p>Courte description.</p>
-      <div class="card-tags"><span class="ctag">PHP</span><span class="ctag r">SQL</span></div>
-      <a href="#" class="card-link">GitHub →</a>
-    </div>
-    <div class="bento-card third todo">
-      <span class="card-context">Perso</span>
-      <div class="card-emoji">⚙️</div>
-      <h3>Projet 5 — À ajouter</h3>
-      <p>Courte description.</p>
-      <div class="card-tags"><span class="ctag">Python</span></div>
-      <a href="#" class="card-link">GitHub →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ COMPETENCES ═══════════════ -->
-<section id="competences">
-  <div class="sec-head">
-    <div class="sec-kicker"><span></span>Savoir-faire</div>
-    <h2 class="sec-title">Mes <em>Compétences</em></h2>
-  </div>
-  <div class="skills-layout">
-
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-ico">🌐</div><h4>Langages Web</h4></div>
-      <div class="sk-items">
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">HTML / CSS</span><span class="sk-lvl">Bonne maîtrise</span></div><div class="sk-track"><div class="sk-bar" style="width:80%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">PHP</span><span class="sk-lvl">Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:65%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">JavaScript</span><span class="sk-lvl">Notions</span></div><div class="sk-track"><div class="sk-bar" style="width:35%"></div></div></div>
-      </div>
-    </div>
-
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-ico">⚙️</div><h4>Langages &amp; Scripts</h4></div>
-      <div class="sk-items">
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Python</span><span class="sk-lvl">Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:65%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Kotlin</span><span class="sk-lvl">Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:55%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">PowerShell</span><span class="sk-lvl">Stage · Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:55%"></div></div></div>
-      </div>
-    </div>
-
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-ico">🗄️</div><h4>Bases de données</h4></div>
-      <div class="sk-items">
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">SQL / MySQL</span><span class="sk-lvl">Bonne maîtrise</span></div><div class="sk-track"><div class="sk-bar" style="width:70%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Modélisation BDD</span><span class="sk-lvl">Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:60%"></div></div></div>
-      </div>
-    </div>
-
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-ico">🖥️</div><h4>Système &amp; Infra</h4></div>
-      <div class="sk-items">
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Windows Server / AD</span><span class="sk-lvl">Stage · Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:55%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Virtualisation (VM)</span><span class="sk-lvl">Stage · Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:50%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Linux (bases)</span><span class="sk-lvl">Notions</span></div><div class="sk-track"><div class="sk-bar" style="width:38%"></div></div></div>
-      </div>
-    </div>
-
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-ico">🛠️</div><h4>Outils</h4></div>
-      <div class="sk-items">
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Git / GitHub</span><span class="sk-lvl">Intermédiaire</span></div><div class="sk-track"><div class="sk-bar" style="width:60%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Certification PIX</span><span class="sk-lvl">Obtenue</span></div><div class="sk-track"><div class="sk-bar" style="width:75%"></div></div></div>
-      </div>
-    </div>
-
-    <div class="sk-card reveal">
-      <div class="sk-head"><div class="sk-ico">🌍</div><h4>Langues</h4></div>
-      <div class="sk-items">
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Français</span><span class="sk-lvl">Langue maternelle</span></div><div class="sk-track"><div class="sk-bar" style="width:100%"></div></div></div>
-        <div class="sk-row"><div class="sk-meta"><span class="sk-name">Anglais</span><span class="sk-lvl">Niveau B2-C1</span></div><div class="sk-track"><div class="sk-bar" style="width:80%"></div></div></div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══════════════ VEILLE ═══════════════ -->
-<section id="veille">
-  <div class="sec-head">
-    <div class="sec-kicker"><span></span>Veille Technologique</div>
-    <h2 class="sec-title">Transmission audio <em>sans fil</em></h2>
-    <p class="sec-desc">Analyse des protocoles de transmission audio sans fil — du Bluetooth classique aux codecs haute fidélité et au streaming réseau.</p>
-  </div>
-  <div class="veille-layout">
-    <div class="veille-main reveal">
-      <div class="veille-cover">
-        <div class="veille-cover-tag">BTS SIO SLAM · 2025‑2026</div>
-        <h3>Les protocoles de transmission audio sans fil</h3>
-        <p>Bluetooth, aptX, LDAC, AirPlay — évolutions, comparatif et enjeux pour les développeurs</p>
-      </div>
-      <div class="veille-body">
-
-        <div class="veille-sec">
-          <h4>Qu'est-ce que la veille technologique ?</h4>
-          <p>La veille technologique consiste à surveiller et analyser les évolutions techniques d'un domaine pour anticiper les tendances et innovations. Elle permet de rester à jour sur les nouvelles solutions, protocoles et standards du secteur numérique. Dans le cadre du BTS SIO, elle constitue une compétence clé pour tout professionnel de l'informatique.</p>
-        </div>
-
-        <div class="veille-sec">
-          <h4>Pourquoi ce sujet ?</h4>
-          <p>La transmission audio sans fil est omniprésente dans notre quotidien : casques Bluetooth, enceintes connectées, home cinema, barres de son… L'abandon progressif de la prise jack par les fabricants et la généralisation du Bluetooth soulèvent des questions concrètes sur la qualité sonore, la latence et la compatibilité entre appareils. Ces problématiques sont directement liées aux choix de protocoles — un sujet à la frontière du logiciel et du matériel, qui illustre bien les enjeux du BTS SIO.</p>
-        </div>
-
-        <div class="veille-sec">
-          <h4>Les principales technologies</h4>
-          <div class="proto-row">
-            <div class="proto-box">
-              <div class="pico">📡</div>
-              <h5>Bluetooth A2DP</h5>
-              <p>Profil audio standard depuis 2003. Qualité et latence dépendent du codec utilisé (SBC par défaut).</p>
+      <div class="hero-card reveal">
+        <div class="hero-card-label">En bref</div>
+        <div class="hc-row">
+          <div class="hc-row-left">
+            <div class="hc-icon">🎓</div>
+            <div>
+              <div class="hc-title">BTS SIO SLAM</div>
+              <div class="hc-sub">Lycée Léonard de Vinci, Melun</div>
             </div>
-            <div class="proto-box">
-              <div class="pico">🎵</div>
-              <h5>aptX &amp; LDAC</h5>
-              <p>Codecs haute qualité réduisant la compression. LDAC (Sony) permet un débit jusqu'à 990 kbps.</p>
-            </div>
-            <div class="proto-box">
-              <div class="pico">📶</div>
-              <h5>AirPlay 2 / Wi-Fi</h5>
-              <p>Streaming sur réseau local. Qualité audio lossless possible, latence quasi nulle, multi-zones.</p>
+          </div>
+          <span class="hc-badge">2ème année</span>
+        </div>
+        <div class="hc-row">
+          <div class="hc-row-left">
+            <div class="hc-icon">🏛️</div>
+            <div>
+              <div class="hc-title">2 stages BTS réalisés</div>
+              <div class="hc-sub">Préfecture de Seine-et-Marne</div>
             </div>
           </div>
         </div>
-
-        <div class="veille-sec">
-          <h4>Comparatif des protocoles</h4>
-          <table class="cmp-table">
-            <thead>
-              <tr><th>Protocole</th><th>Portée</th><th>Latence</th><th>Qualité</th><th>Compatibilité</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>SBC (Bluetooth)</td><td>~10 m</td><td>~150 ms</td><td>Basique</td><td>Universelle</td></tr>
-              <tr><td>aptX</td><td>~10 m</td><td>~40 ms</td><td>Bonne</td><td>Android / PC</td></tr>
-              <tr><td>aptX Low Latency</td><td>~10 m</td><td>~32 ms</td><td>Bonne</td><td>Limitée</td></tr>
-              <tr><td>LDAC (Sony)</td><td>~10 m</td><td>~80 ms</td><td>Haute fidélité</td><td>Android 8+</td></tr>
-              <tr><td>AirPlay 2</td><td>Réseau local</td><td>~2 ms</td><td>Lossless</td><td>Écosystème Apple</td></tr>
-            </tbody>
-          </table>
+        <div class="hc-row">
+          <div class="hc-row-left">
+            <div class="hc-icon">💻</div>
+            <div>
+              <div class="hc-title">6 technologies</div>
+              <div class="hc-sub">
+                PHP · Python · Kotlin · SQL · HTML/CSS · PowerShell
+              </div>
+            </div>
+          </div>
         </div>
-
-        <div class="veille-sec">
-          <h4>Enjeux et évolutions récentes</h4>
-          <p>Le standard <strong style="color:var(--violet2)">Bluetooth LE Audio</strong> (2023) représente une révolution : il introduit le codec LC3, qui offre une meilleure qualité à débit réduit, et le protocole Auracast permettant la diffusion vers un nombre illimité d'appareils. Ces évolutions ouvrent la voie à de nouveaux usages comme les sous-titres audio dans les lieux publics ou le partage de son entre plusieurs casques. Pour un développeur, comprendre ces protocoles permet de mieux concevoir des applications de streaming ou d'objets connectés audio.</p>
+        <div class="hc-row">
+          <div class="hc-row-left">
+            <div class="hc-icon">🌍</div>
+            <div>
+              <div class="hc-title">Langues</div>
+              <div class="hc-sub">Français natif · Anglais B2-C1</div>
+            </div>
+          </div>
         </div>
-
-      </div>
-    </div>
-
-    <div class="veille-side">
-      <div class="vs-block reveal">
-        <h4>Définition</h4>
-        <p>La veille stratégique englobe la surveillance, la collecte et la diffusion d'informations visant à <strong style="color:var(--text)">anticiper les évolutions</strong> technologiques et leur impact sur les organisations et les pratiques professionnelles.</p>
-      </div>
-      <div class="vs-block reveal">
-        <h4>Points clés</h4>
-        <div class="key-points">
-          <div class="kp">📉 Le codec SBC reste le plus répandu mais offre la moins bonne qualité</div>
-          <div class="kp">🔊 LDAC permet un débit 3× supérieur au aptX standard</div>
-          <div class="kp">🆕 Bluetooth LE Audio et LC3 sont les standards d'avenir</div>
-          <div class="kp">📱 Le choix du codec impacte directement la batterie et la latence</div>
+        <div class="hc-row">
+          <div class="hc-row-left">
+            <div class="hc-icon">📍</div>
+            <div>
+              <div class="hc-title">Châteaubleau, 77130</div>
+              <div class="hc-sub">
+                07 78 56 01 56 · clementkraft77160@gmail.com
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="vs-block reveal">
-        <h4>Sources utilisées</h4>
-        <div class="src-list">
-          <div class="src-item"><span>🔗</span><div><div class="src-name">bluetooth.com</div><div class="src-desc">Documentation officielle Bluetooth SIG</div></div></div>
-          <div class="src-item"><span>🔗</span><div><div class="src-name">What Hi-Fi</div><div class="src-desc">Comparatifs codecs et tests audio</div></div></div>
-          <div class="src-item"><span>🔗</span><div><div class="src-name">Apple Developer</div><div class="src-desc">Spécifications AirPlay 2</div></div></div>
-          <div class="src-item"><span>🔗</span><div><div class="src-name">Sony — LDAC</div><div class="src-desc">Whitepaper technique LDAC</div></div></div>
-          <div class="src-item"><span>🔗</span><div><div class="src-name">Qualcomm</div><div class="src-desc">Documentation aptX &amp; aptX HD</div></div></div>
+    </section>
+
+    <!-- ═══ A PROPOS ═══ -->
+    <section id="about">
+      <div class="sec-inner">
+        <div class="sec-head">
+          <div class="sec-kicker"><span></span>Présentation</div>
+          <h2 class="sec-title">À propos <em>de moi</em></h2>
+        </div>
+        <div class="about-wrapper">
+          <div>
+            <div class="about-body">
+              <p>
+                Je suis <strong>Clément KRAFT-VALENTIN</strong>, étudiant en
+                <strong>BTS SIO option SLAM</strong> au lycée Léonard de Vinci
+                de Melun. Le travail m'intéresse profondément et je cherche à
+                avoir de multiples expériences professionnelles dans plusieurs
+                domaines.
+              </p>
+              <p>
+                Le sport, la musique et mon projet professionnel représentent
+                une grande source de motivation. Mes deux stages à la
+                <strong>Préfecture de Seine-et-Marne</strong> — notamment la
+                mise en place d'un Active Directory sous Windows Server 2022
+                avec gestion automatisée en PowerShell — m'ont permis de
+                travailler au sein d'un service informatique d'État aux côtés
+                d'ingénieurs.
+              </p>
+              <p>
+                Curieux, adaptable et pédagogue, je m'investis aussi en dehors
+                du numérique : BAFA obtenu, animateur et encadrant SNU.
+              </p>
+            </div>
+            <div class="about-numbers">
+              <div class="num-box">
+                <div class="num-val">2</div>
+                <div class="num-label">Stages BTS</div>
+              </div>
+              <div class="num-box">
+                <div class="num-val">6+</div>
+                <div class="num-label">Technologies</div>
+              </div>
+              <div class="num-box">
+                <div class="num-val">B2/C1</div>
+                <div class="num-label">Anglais</div>
+              </div>
+              <div class="num-box">
+                <div class="num-val">SLAM</div>
+                <div class="num-label">Option BTS</div>
+              </div>
+            </div>
+            <div class="softskills">
+              <div class="ss-title">Qualités personnelles</div>
+              <div class="ss-grid">
+                <div class="ss-item">🔄 Adaptabilité</div>
+                <div class="ss-item">🤝 Travail en équipe</div>
+                <div class="ss-item">⚡ Dynamisme</div>
+                <div class="ss-item">💬 Communication</div>
+                <div class="ss-item">🧑‍🏫 Pédagogie</div>
+                <div class="ss-item">🎯 Motivation</div>
+              </div>
+            </div>
+          </div>
+          <div class="bts-block reveal">
+            <div class="bts-top">
+              <h3>Ma Formation · BTS SIO</h3>
+              <p>
+                Le BTS Services Informatiques aux Organisations forme des
+                techniciens capables de concevoir et gérer des solutions
+                informatiques au sein des organisations.
+              </p>
+            </div>
+            <div class="bts-options">
+              <div class="bts-opt">
+                <span class="bts-opt-tag">Autre option</span>
+                <h4>SISR</h4>
+                <p>Systèmes &amp; Réseaux</p>
+                <ul>
+                  <li>Administration réseau</li>
+                  <li>Cybersécurité</li>
+                  <li>Virtualisation</li>
+                  <li>Support</li>
+                </ul>
+              </div>
+              <div class="bts-opt active">
+                <span class="bts-opt-tag">Mon choix ✓</span>
+                <h4>SLAM</h4>
+                <p>Développement applicatif</p>
+                <ul>
+                  <li>Développement d'apps</li>
+                  <li>Bases de données</li>
+                  <li>POO &amp; algorithmique</li>
+                  <li>Gestion de projets</li>
+                </ul>
+              </div>
+            </div>
+            <div class="bts-bottom">
+              <strong>Pourquoi SLAM ?</strong> — Cette option correspond à mon
+              envie de créer. Elle me permet de concevoir des projets personnels
+              et professionnels concrets, en alliant logique et créativité.
+            </div>
+            <div class="certifs">
+              <div class="certif-label">Certifications &amp; Diplômes</div>
+              <div class="certif-list">
+                <span class="certif">🎓 Baccalauréat STI2D</span>
+                <span class="certif">🏅 Certification PIX</span>
+                <span class="certif">🚗 ASSR 1 &amp; 2</span>
+                <span class="certif">🩺 PCS &amp; SST</span>
+                <span class="certif">🏕️ BAFA complet</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- ═══════════════ CONTACT ═══════════════ -->
-<section id="contact">
-  <div class="contact-inner">
-    <div class="sec-kicker" style="justify-content:center"><span></span>Contact<span></span></div>
-    <h2 class="sec-title" style="margin-bottom:.5rem">Travaillons <em>ensemble</em></h2>
-    <p>Disponible pour des projets, opportunités ou échanges professionnels.</p>
-    <a href="mailto:clementkraft77160@gmail.com" class="email-card"><span>✉️</span> clementkraft77160@gmail.com</a>
-    <div class="contact-phone">📞 07 78 56 01 56</div>
-    <div class="socials">
-      <a href="https://github.com/Kraft-C" target="_blank" class="soc-btn">
-        <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.8-.26.8-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23A11.5 11.5 0 0 1 12 5.8c1.02.005 2.05.14 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.7.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
-        GitHub · Kraft-C
-      </a>
-      <a href="CV-Kraft-Valentin-Clement.pdf" download class="soc-btn">
-        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        Télécharger mon CV
-      </a>
-    </div>
-  </div>
-</section>
+    <!-- ═══ PARCOURS ═══ -->
+    <section id="parcours">
+      <div class="sec-inner">
+        <div class="sec-head">
+          <div class="sec-kicker"><span></span>Chronologie</div>
+          <h2 class="sec-title">Mon <em>Parcours</em></h2>
+        </div>
+        <div class="timeline-v2">
+          <div class="tlv2-year-block">
+            <div class="tlv2-year-label">2021</div>
+            <div class="tlv2-events">
+              <div class="tlv2-entry stage">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip stage-chip">Stage 3ème</span>
+                <h3>
+                  🏛️ Janvier — Stage de 3ème · Préfecture de Seine-et-Marne
+                </h3>
+                <p>
+                  Découverte de l'environnement informatique professionnel à la
+                  direction du numérique. Aide à la préparation des ordinateurs
+                  pour les agents de la préfecture.
+                </p>
+              </div>
+            </div>
+          </div>
 
-<!-- ═══════════════ FOOTER ═══════════════ -->
-<footer>
-  <p>© 2026 <strong>KRAFT-VALENTIN Clément</strong> · BTS SIO SLAM · Lycée Léonard de Vinci, Melun</p>
-</footer>
+          <div class="tlv2-year-block">
+            <div class="tlv2-year-label">2022–2023</div>
+            <div class="tlv2-events">
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip formation">Formation</span>
+                <h3>🏫 Lycée Les Pannevelles — Provins</h3>
+                <p>
+                  Terminale STI2D, spécialité Architecture &amp; Construction.
+                  Rigueur technique et méthode de conception.
+                </p>
+              </div>
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip perso">Engagement</span>
+                <h3>
+                  🏕️ Octobre 2023 — 1ère étape BAFA · La Ligue de l'Enseignement
+                </h3>
+                <p>
+                  Formation générale sur 8 jours. Préparation d'animations pour
+                  enfants, travail en équipe et sens de l'organisation.
+                </p>
+              </div>
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip formation">Formation</span>
+                <h3>💻 Septembre 2023 — Entrée en 1ère année BTS SIO SLAM</h3>
+                <p>
+                  Lycée Léonard de Vinci, Melun. Découverte du développement
+                  logiciel, bases de données et POO. Premiers projets en PHP,
+                  HTML/CSS et SQL.
+                </p>
+              </div>
+            </div>
+          </div>
 
-<script>
-  const ro = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('in'); }), {threshold:.08});
-  document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+          <div class="tlv2-year-block">
+            <div class="tlv2-year-label">2024</div>
+            <div class="tlv2-events">
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip formation">Diplôme</span>
+                <h3>
+                  🎓 Juin 2024 — Baccalauréat STI2D obtenu · Lycée Les
+                  Pannevelles, Provins
+                </h3>
+                <p>Spécialité Architecture &amp; Construction.</p>
+              </div>
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip perso">Expérience</span>
+                <h3>
+                  🌞 Juillet–Août 2024 — Animateur · Centre de loisirs SLV,
+                  Provins
+                </h3>
+                <p>
+                  Animation auprès d'enfants pendant les vacances d'été. Gestion
+                  de groupes, conception d'activités et responsabilité au
+                  quotidien.
+                </p>
+              </div>
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip formation">Formation</span>
+                <h3>💻 Septembre 2024 — Entrée en 2ème année BTS SIO SLAM</h3>
+                <p>
+                  Approfondissement sur Kotlin, Python. Projets plus ambitieux.
+                  Préparation aux épreuves E4, E5 et E6.
+                </p>
+              </div>
+            </div>
+          </div>
 
-  const secs = document.querySelectorAll('section[id]');
-  const nls  = document.querySelectorAll('.nav-links a');
-  window.addEventListener('scroll', () => {
-    let cur = '';
-    secs.forEach(s => { if(window.scrollY >= s.offsetTop - 140) cur = s.id; });
-    nls.forEach(a => { a.style.color = a.getAttribute('href') === '#'+cur ? 'var(--violet2)' : ''; });
-  });
+          <div class="tlv2-year-block">
+            <div class="tlv2-year-label">2025</div>
+            <div class="tlv2-events">
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip perso">Engagement</span>
+                <h3>🏕️ Février 2025 — Approfondissement BAFA obtenu</h3>
+                <p>Fin de formation BAFA. Diplôme complet obtenu.</p>
+              </div>
+              <div class="tlv2-entry stage">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip stage-chip">Stage BTS 1</span>
+                <h3>
+                  🏛️ 19 mai – 27 juin 2025 — Stage 1ère année · Préfecture de
+                  Melun
+                </h3>
+                <p>
+                  Service informatique (DNUM), au sein d'une équipe
+                  d'ingénieurs. Apprentissage PowerShell, création d'un Active
+                  Directory complet sur VM Windows Server 2022, scripts
+                  d'automatisation des agents.
+                </p>
+                <a
+                  href="rapport-stage-1.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  class="tl-stage-link"
+                  >📄 Consulter le rapport de stage</a
+                >
+              </div>
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip perso">Engagement</span>
+                <h3>
+                  🪖 Juillet 2025 — PMG · Préparation Militaire de la
+                  Gendarmerie, Beynes
+                </h3>
+                <p>
+                  Discipline, cohésion de groupe, gestion du stress et
+                  dépassement de soi.
+                </p>
+              </div>
+              <div class="tlv2-entry">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip perso">Engagement</span>
+                <h3>🏳️ Novembre 2025 — Encadrant SNU · Maisons-Alfort</h3>
+                <p>
+                  Encadrement de jeunes dans le cadre du Service National
+                  Universel. Responsabilité et pédagogie.
+                </p>
+              </div>
+            </div>
+          </div>
 
-  document.querySelectorAll('.bento-card').forEach(card => {
-    card.addEventListener('mousemove', e => {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty('--mx', ((e.clientX-r.left)/r.width*100)+'%');
-      card.style.setProperty('--my', ((e.clientY-r.top)/r.height*100)+'%');
-    });
-  });
-</script>
-</body>
+          <div class="tlv2-year-block">
+            <div class="tlv2-year-label">2026</div>
+            <div class="tlv2-events">
+              <div class="tlv2-entry stage">
+                <div class="tlv2-dot"></div>
+                <span class="tl-chip stage-chip">Stage BTS 2</span>
+                <h3>
+                  🏛️ 5 janvier – 13 février 2026 — Stage 2ème année · Préfecture
+                  de Melun
+                </h3>
+                <p>
+                  Retour au service informatique de la Préfecture de Melun.
+                  Poursuite et approfondissement des travaux d'infrastructure et
+                  de scripting.
+                </p>
+                <a href="#" class="tl-stage-link soon"
+                  >📄 Rapport en cours de rédaction</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ STAGES ═══ -->
+    <section id="stages">
+      <div class="sec-inner">
+        <div class="sec-head">
+          <div class="sec-kicker">
+            <span></span>Expériences professionnelles
+          </div>
+          <h2 class="sec-title">Mes <em>Stages</em></h2>
+          <p class="sec-desc">
+            Deux stages effectués au service informatique (DNUM) de la
+            Préfecture de Melun, au sein d'une équipe d'ingénieurs
+            infrastructure.
+          </p>
+        </div>
+        <div class="stages-grid">
+          <div class="stage-card reveal">
+            <div class="stage-header">
+              <div class="stage-num">Stage 1 · 1ère année BTS SIO</div>
+              <h3>🏛️ Préfecture de Seine-et-Marne — Melun</h3>
+              <div class="stage-date">
+                19 mai 2025 → 27 juin 2025 · 6 semaines
+              </div>
+            </div>
+            <div class="stage-body">
+              <p>
+                Intégré au service informatique DNUM côté infrastructure, aux
+                côtés d'ingénieurs système. L'objectif principal : apprendre
+                PowerShell et l'appliquer à la gestion d'un Active Directory.
+              </p>
+              <div class="stage-missions">
+                <div class="mission">
+                  Semaine 1 — Auto-formation PowerShell, exploration de l'AD en
+                  lecture seule
+                </div>
+                <div class="mission">
+                  Semaine 2 — Création de scripts d'entraînement (classement
+                  CSV, jeu culture générale)
+                </div>
+                <div class="mission">
+                  Semaines 3–4 — Montage VM Windows Server 2022, création d'un
+                  AD complet
+                </div>
+                <div class="mission">
+                  Semaines 5–6 — Scripts d'import Excel → création automatique
+                  de comptes dans l'AD
+                </div>
+              </div>
+              <div class="stage-tags">
+                <span class="stag">Windows Server 2022</span>
+                <span class="stag">Active Directory</span>
+                <span class="stag">PowerShell</span>
+                <span class="stag">VirtualBox</span>
+                <span class="stag">Automatisation</span>
+              </div>
+            </div>
+            <div class="stage-footer">
+              <a
+                href="rapport-stage-1.pdf"
+                target="_blank"
+                rel="noopener"
+                class="dl-btn"
+                >📄 Consulter le rapport de stage</a
+              >
+            </div>
+          </div>
+          <div class="stage-card reveal">
+            <div class="stage-header">
+              <div class="stage-num">Stage 2 · 2ème année BTS SIO</div>
+              <h3>🏛️ Préfecture de Seine-et-Marne — Melun</h3>
+              <div class="stage-date">
+                5 janvier 2026 → 13 février 2026 · 6 semaines
+              </div>
+            </div>
+            <div class="stage-body">
+              <p>
+                Retour au service informatique de la Préfecture de Melun.
+                Poursuite des travaux d'infrastructure et approfondissement des
+                compétences en administration système et scripting.
+              </p>
+              <div class="stage-missions">
+                <div class="mission">Mission 1 — à compléter</div>
+                <div class="mission">Mission 2 — à compléter</div>
+                <div class="mission">Mission 3 — à compléter</div>
+              </div>
+              <div class="stage-tags">
+                <span class="stag">Infrastructure</span>
+                <span class="stag">Administration système</span>
+                <span class="stag">PowerShell</span>
+              </div>
+            </div>
+            <div class="stage-footer">
+              <a href="#" class="dl-btn soon"
+                >📄 Rapport en cours de rédaction</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="stage-bonus reveal">
+          <div class="bonus-icon">⭐</div>
+          <div>
+            <div class="bonus-label">Stage de 3ème · Janvier 2021</div>
+            <div class="bonus-text">
+              Préfecture de Seine-et-Marne · Direction du numérique — Découverte
+              de l'environnement informatique professionnel, aide à la
+              préparation des postes pour les agents.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PROJETS ═══ -->
+    <section id="projets">
+      <div class="sec-inner">
+        <div class="sec-head">
+          <div class="sec-kicker"><span></span>Réalisations</div>
+          <h2 class="sec-title">Mes <em>Projets</em></h2>
+          <p class="sec-desc">Projets réalisés en BTS et en dehors.</p>
+        </div>
+        <div class="bento">
+          <div class="bento-card wide todo">
+            <span class="card-context">BTS SIO</span>
+            <div class="card-emoji">📁</div>
+            <h3>Projet 1 — À ajouter</h3>
+            <p>
+              Décris ton projet ici : objectif, fonctionnement, ce que tu as
+              appris. Carte large = ton projet principal.
+            </p>
+            <div class="card-tags">
+              <span class="ctag">PHP</span><span class="ctag">SQL</span
+              ><span class="ctag">HTML/CSS</span>
+            </div>
+            <a href="#" class="card-link">Voir sur GitHub →</a>
+          </div>
+          <div class="bento-card mid todo">
+            <span class="card-context">Perso</span>
+            <div class="card-emoji"><!-- emoji --></div>
+            <h3>Jeu de la vie de Conway</h3>
+            <p>
+              Une cellule naît si elle a exactement trois voisines, survit si
+              elle a deux ou trois voisines vivantes, et meurt dans le cas
+              contraire
+            </p>
+            <div class="card-tags">
+              <span class="ctag">HTML/CSS</span>
+              <span class="ctag">JavaScript</span>
+            </div>
+            <a href="Conway_V2/index.html" class="card-link"
+              >Voir le projet →</a
+            >
+          </div>
+          <div class="bento-card third todo">
+            <span class="card-context">BTS SIO</span>
+            <div class="card-emoji">📱</div>
+            <h3>Projet 3 — À ajouter</h3>
+            <p>Courte description.</p>
+            <div class="card-tags"><span class="ctag r">Kotlin</span></div>
+            <a href="#" class="card-link">GitHub →</a>
+          </div>
+          <div class="bento-card third todo">
+            <span class="card-context">BTS SIO</span>
+            <div class="card-emoji">🌐</div>
+            <h3>Projet 4 — À ajouter</h3>
+            <p>Courte description.</p>
+            <div class="card-tags">
+              <span class="ctag">PHP</span><span class="ctag r">SQL</span>
+            </div>
+            <a href="#" class="card-link">GitHub →</a>
+          </div>
+          <div class="bento-card third todo">
+            <span class="card-context">Perso</span>
+            <div class="card-emoji">⚙️</div>
+            <h3>Projet 5 — À ajouter</h3>
+            <p>Courte description.</p>
+            <div class="card-tags"><span class="ctag">Python</span></div>
+            <a href="#" class="card-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ COMPETENCES ═══ -->
+    <section id="competences">
+      <div class="sec-inner">
+        <div class="sec-head">
+          <div class="sec-kicker"><span></span>Savoir-faire</div>
+          <h2 class="sec-title">Mes <em>Compétences</em></h2>
+        </div>
+        <div class="skills-new">
+          <div class="sk-category reveal">
+            <div class="sk-cat-header">
+              <div class="sk-cat-icon">🌐</div>
+              <h3>Développement Web</h3>
+            </div>
+            <div class="sk-items-row">
+              <div class="sk-badge lvl-good">
+                <span class="sk-b-name">HTML / CSS</span
+                ><span class="sk-b-lvl">Bonne maîtrise</span>
+              </div>
+              <div class="sk-badge lvl-mid">
+                <span class="sk-b-name">PHP</span
+                ><span class="sk-b-lvl">Intermédiaire</span>
+              </div>
+              <div class="sk-badge lvl-basic">
+                <span class="sk-b-name">JavaScript</span
+                ><span class="sk-b-lvl">Notions</span>
+              </div>
+            </div>
+          </div>
+          <div class="sk-category reveal">
+            <div class="sk-cat-header">
+              <div class="sk-cat-icon">⚙️</div>
+              <h3>Langages &amp; Scripts</h3>
+            </div>
+            <div class="sk-items-row">
+              <div class="sk-badge lvl-mid">
+                <span class="sk-b-name">Python</span
+                ><span class="sk-b-lvl">Intermédiaire</span>
+              </div>
+              <div class="sk-badge lvl-mid">
+                <span class="sk-b-name">Kotlin</span
+                ><span class="sk-b-lvl">Intermédiaire</span>
+              </div>
+              <div class="sk-badge lvl-mid stage-skill">
+                <span class="sk-b-name">PowerShell</span
+                ><span class="sk-b-lvl">Stage ✓</span>
+              </div>
+            </div>
+          </div>
+          <div class="sk-category reveal">
+            <div class="sk-cat-header">
+              <div class="sk-cat-icon">🗄️</div>
+              <h3>Bases de données</h3>
+            </div>
+            <div class="sk-items-row">
+              <div class="sk-badge lvl-good">
+                <span class="sk-b-name">SQL / MySQL</span
+                ><span class="sk-b-lvl">Bonne maîtrise</span>
+              </div>
+              <div class="sk-badge lvl-mid">
+                <span class="sk-b-name">Modélisation BDD</span
+                ><span class="sk-b-lvl">Intermédiaire</span>
+              </div>
+            </div>
+          </div>
+          <div class="sk-category reveal">
+            <div class="sk-cat-header">
+              <div class="sk-cat-icon">🖥️</div>
+              <h3>Système &amp; Infrastructure</h3>
+            </div>
+            <div class="sk-items-row">
+              <div class="sk-badge lvl-mid stage-skill">
+                <span class="sk-b-name">Windows Server / AD</span
+                ><span class="sk-b-lvl">Stage ✓</span>
+              </div>
+              <div class="sk-badge lvl-mid stage-skill">
+                <span class="sk-b-name">Virtualisation (VM)</span
+                ><span class="sk-b-lvl">Stage ✓</span>
+              </div>
+              <div class="sk-badge lvl-basic">
+                <span class="sk-b-name">Linux</span
+                ><span class="sk-b-lvl">Notions</span>
+              </div>
+            </div>
+          </div>
+          <div class="sk-category reveal">
+            <div class="sk-cat-header">
+              <div class="sk-cat-icon">🛠️</div>
+              <h3>Outils</h3>
+            </div>
+            <div class="sk-items-row">
+              <div class="sk-badge lvl-mid">
+                <span class="sk-b-name">Git / GitHub</span
+                ><span class="sk-b-lvl">Intermédiaire</span>
+              </div>
+              <div class="sk-badge lvl-good cert-skill">
+                <span class="sk-b-name">Certification PIX</span
+                ><span class="sk-b-lvl">Obtenue 🏅</span>
+              </div>
+            </div>
+          </div>
+          <div class="sk-category reveal">
+            <div class="sk-cat-header">
+              <div class="sk-cat-icon">🌍</div>
+              <h3>Langues</h3>
+            </div>
+            <div class="sk-items-row">
+              <div class="sk-badge lvl-expert">
+                <span class="sk-b-name">Français</span
+                ><span class="sk-b-lvl">Langue maternelle</span>
+              </div>
+              <div class="sk-badge lvl-good">
+                <span class="sk-b-name">Anglais</span
+                ><span class="sk-b-lvl">Niveau B2-C1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sk-legend">
+          <div class="sk-legend-title">Légende des niveaux</div>
+          <div class="sk-legend-items">
+            <span class="sll lvl-expert">Langue maternelle</span>
+            <span class="sll lvl-good">Bonne maîtrise</span>
+            <span class="sll lvl-mid">Intermédiaire</span>
+            <span class="sll lvl-basic">Notions</span>
+            <span class="sll stage-skill">Acquis en stage</span>
+            <span class="sll cert-skill">Certifié</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ VEILLE TECHNO — NUX C-5RC ═══ -->
+    <section id="veille">
+      <div class="sec-inner">
+        <div class="sec-head">
+          <div class="sec-kicker"><span></span>Veille Technologique</div>
+          <h2 class="sec-title">
+            Systèmes audio sans fil <em>pour instruments</em>
+          </h2>
+          <p class="sec-desc">
+            Comment envoyer le son de sa guitare à son ampli sans câble ? Focus
+            sur le NUX C-5RC et les technologies sans fil pour musiciens.
+          </p>
+        </div>
+
+        <div class="veille-simple">
+          <!-- Intro -->
+          <div class="vs-intro reveal">
+            <div class="vs-intro-left">
+              <div class="vs-tag">Qu'est-ce que la veille technologique ?</div>
+              <p>
+                La veille technologique consiste à se tenir informé des
+                évolutions dans un domaine technique précis. En BTS SIO, c'est
+                une compétence clé : un professionnel de l'informatique doit
+                savoir identifier les nouvelles technologies, les analyser et
+                comprendre leur impact.
+              </p>
+              <div class="vs-tag" style="margin-top: 1.2rem">
+                Pourquoi ce sujet ?
+              </div>
+              <p>
+                Bassiste, j'utilise personnellement le
+                <strong style="color: var(--violet2)">NUX C-5RC</strong>, un
+                système sans fil qui remplace le câble entre la basse et
+                l'ampli. Ce sujet m'a permis de comprendre la technologie
+                derrière un outil de mon quotidien, et de faire le lien avec les
+                protocoles de transmission sans fil étudiés en informatique.
+              </p>
+            </div>
+            <div class="vs-intro-right">
+              <div class="vs-quick-fact">
+                <div class="vqf-icon">🎸</div>
+                <div class="vqf-text">
+                  <strong>Le problème du câble</strong>
+                  <span
+                    >Un câble jack relie la basse à l'ampli — mais il se prend
+                    dans les pieds, limite les mouvements et peut claquer en
+                    plein concert. La solution : envoyer le signal audio par
+                    ondes radio, comme une Wi-Fi pour la musique.</span
+                  >
+                </div>
+              </div>
+              <div class="vs-quick-fact" style="margin-top: 1rem">
+                <div class="vqf-icon">📦</div>
+                <div class="vqf-text">
+                  <strong>Le NUX C-5RC en pratique</strong>
+                  <span
+                    >Un petit émetteur se branche sur la basse, un récepteur sur
+                    l'ampli. On allume les deux, ils se connectent
+                    automatiquement. Portée jusqu'à 30 m, latence inférieure à 5
+                    ms — imperceptible à l'oreille.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 technologies -->
+          <div class="vs-section-title reveal">
+            Comment ça fonctionne — les 3 grandes bandes de fréquence
+          </div>
+          <div class="vs-cards reveal">
+            <div class="vs-card">
+              <div class="vs-card-icon">📻</div>
+              <h4>2,4 GHz — La bande encombrée</h4>
+              <p>
+                C'est la fréquence utilisée par la majorité des appareils du
+                quotidien : Wi-Fi, Bluetooth, téléphones sans fil, babyphones...
+                Sur scène ou en ville, elle est saturée, ce qui cause des
+                coupures et des interférences.
+              </p>
+              <div class="vs-card-tags">
+                <span>Wi-Fi</span><span>Bluetooth</span><span>Très répandu</span
+                ><span>Risque d'interférence</span>
+              </div>
+            </div>
+            <div class="vs-card featured">
+              <div class="vs-card-badge">NUX C-5RC ✓</div>
+              <div class="vs-card-icon">📡</div>
+              <h4>5,8 GHz — La bande choisie par le NUX</h4>
+              <p>
+                Beaucoup moins utilisée que le 2,4 GHz. Le NUX C-5RC opère sur
+                cette fréquence pour éviter les interférences. Résultat : un
+                signal stable même dans un environnement chargé (salle de
+                concert, répétition en ville). Transmission en
+                <strong>24 bits / 44,1 kHz</strong> — qualité CD.
+              </p>
+              <div class="vs-card-tags">
+                <span>5,8 GHz</span><span>24-bit audio</span
+                ><span>Peu d'appareils concurrents</span
+                ><span>&lt; 5 ms de latence</span>
+              </div>
+            </div>
+            <div class="vs-card">
+              <div class="vs-card-icon">📶</div>
+              <h4>UHF / Systèmes pro</h4>
+              <p>
+                Les systèmes professionnels (Shure, Sennheiser) utilisent des
+                fréquences UHF pour les microphones sans fil sur grande scène.
+                Plus stables et plus chers, ils nécessitent souvent une
+                configuration manuelle des canaux.
+              </p>
+              <div class="vs-card-tags">
+                <span>Scènes pro</span><span>Microphones</span
+                ><span>Configuration avancée</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tableau comparatif -->
+          <div class="vs-table-wrap reveal">
+            <div class="vs-section-title">
+              Comparatif — câble vs systèmes sans fil
+            </div>
+            <table class="vs-table">
+              <thead>
+                <tr>
+                  <th>Solution</th>
+                  <th>Qualité audio</th>
+                  <th>Latence</th>
+                  <th>Portée</th>
+                  <th>Pratique</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Câble jack classique</td>
+                  <td>⭐⭐⭐⭐⭐</td>
+                  <td>0 ms</td>
+                  <td>Limitée au câble</td>
+                  <td>❌ Se prend les pieds</td>
+                </tr>
+                <tr>
+                  <td>2,4 GHz (entrée de gamme)</td>
+                  <td>⭐⭐⭐</td>
+                  <td>~10 ms</td>
+                  <td>~15 m</td>
+                  <td>⚠️ Interférences possibles</td>
+                </tr>
+                <tr class="highlight-row">
+                  <td>NUX C-5RC (5,8 GHz)</td>
+                  <td>⭐⭐⭐⭐⭐</td>
+                  <td>&lt; 5 ms</td>
+                  <td>30 m</td>
+                  <td>✅ Plug &amp; Play, batterie 15h</td>
+                </tr>
+                <tr>
+                  <td>Systèmes UHF pro</td>
+                  <td>⭐⭐⭐⭐⭐</td>
+                  <td>&lt; 2 ms</td>
+                  <td>100+ m</td>
+                  <td>⚙️ Configuration requise</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Ce qu'il faut retenir + sources -->
+          <div class="vs-bottom reveal">
+            <div class="vs-retenir">
+              <div class="vs-section-title">Ce qu'il faut retenir</div>
+              <div class="vs-points">
+                <div class="vs-point">
+                  <span class="vsp-icon">💡</span>
+                  <p>
+                    Le choix de la fréquence est crucial : 2,4 GHz = universel
+                    mais saturé ; 5,8 GHz = moins répandu donc plus stable pour
+                    les instruments.
+                  </p>
+                </div>
+                <div class="vs-point">
+                  <span class="vsp-icon">⏱️</span>
+                  <p>
+                    La latence doit rester sous 5–7 ms pour être imperceptible à
+                    l'oreille. Le NUX C-5RC garantit &lt; 5 ms — identique à un
+                    câble.
+                  </p>
+                </div>
+                <div class="vs-point">
+                  <span class="vsp-icon">🔋</span>
+                  <p>
+                    Le NUX C-5RC intègre une mallette de recharge portable qui
+                    offre jusqu'à 15 h de batterie totale — idéal pour les
+                    concerts et répétitions.
+                  </p>
+                </div>
+                <div class="vs-point">
+                  <span class="vsp-icon">🔌</span>
+                  <p>
+                    La fonction <strong>CableTone</strong> simule l'effet
+                    capacitif d'un câble de 6 m pour garder le son naturel de
+                    l'instrument, un détail apprécié des guitaristes/bassistes
+                    exigeants.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="vs-sources-block">
+              <div class="vs-section-title">Sources</div>
+              <div class="vs-sources">
+                <a
+                  href="https://nuxaudio.com/product/c5rc/"
+                  target="_blank"
+                  class="vs-source"
+                  >🔗 NUX Audio — Fiche produit officielle C-5RC</a
+                >
+                <a
+                  href="https://www.sweetwater.com/store/detail/NUXC5RC"
+                  target="_blank"
+                  class="vs-source"
+                  >🔗 Sweetwater — Test et avis NUX C-5RC</a
+                >
+                <a
+                  href="https://www.thomannmusic.com/nux_c_5rc_wireless_system.htm"
+                  target="_blank"
+                  class="vs-source"
+                  >🔗 Thomann — Avis utilisateurs</a
+                >
+                <a
+                  href="https://manuals.plus/nux/c-5rc-5-8ghz-wireless-guitar-system-manual"
+                  target="_blank"
+                  class="vs-source"
+                  >🔗 Manuel utilisateur NUX C-5RC</a
+                >
+                <a
+                  href="https://www.bluetooth.com"
+                  target="_blank"
+                  class="vs-source"
+                  >🔗 Bluetooth SIG — Documentation bandes de fréquence</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact">
+      <div class="sec-inner contact-inner-wrap">
+        <div class="sec-kicker" style="justify-content: center">
+          <span></span>Contact<span></span>
+        </div>
+        <h2 class="sec-title" style="margin-bottom: 0.5rem">
+          Travaillons <em>ensemble</em>
+        </h2>
+        <p class="contact-sub">
+          Disponible pour des projets, opportunités ou échanges professionnels.
+        </p>
+        <button class="email-card" id="copyEmailBtn" onclick="copyEmail()">
+          <span>✉️</span>
+          <span id="emailText">clementkraft77160@gmail.com</span>
+          <span class="copy-hint" id="copyHint">Cliquer pour copier</span>
+        </button>
+        <div class="copy-toast" id="copyToast">✅ Adresse copiée !</div>
+        <div class="contact-phone">📞 07 78 56 01 56</div>
+        <div class="socials">
+          <a href="https://github.com/Kraft-C" target="_blank" class="soc-btn">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.8-.26.8-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23A11.5 11.5 0 0 1 12 5.8c1.02.005 2.05.14 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.7.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"
+              />
+            </svg>
+            GitHub · Kraft-C
+          </a>
+          <a
+            href="CV-Kraft-Valentin-Clement.pdf"
+            target="_blank"
+            rel="noopener"
+            class="soc-btn"
+          >
+            <svg
+              width="15"
+              height="15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Télécharger mon CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+      <p>
+        © 2026 <strong>KRAFT-VALENTIN Clément</strong> · BTS SIO SLAM · Lycée
+        Léonard de Vinci, Melun
+      </p>
+    </footer>
+
+    <script>
+      const ro = new IntersectionObserver(
+        (e) =>
+          e.forEach((x) => {
+            if (x.isIntersecting) x.target.classList.add("in");
+          }),
+        { threshold: 0.08 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => ro.observe(el));
+
+      const secs = document.querySelectorAll("section[id]");
+      const nls = document.querySelectorAll(".nav-links a");
+      window.addEventListener("scroll", () => {
+        let cur = "";
+        secs.forEach((s) => {
+          if (window.scrollY >= s.offsetTop - 140) cur = s.id;
+        });
+        nls.forEach((a) => {
+          a.style.color =
+            a.getAttribute("href") === "#" + cur ? "var(--violet2)" : "";
+        });
+      });
+
+      document.querySelectorAll(".bento-card").forEach((card) => {
+        card.addEventListener("mousemove", (e) => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty(
+            "--mx",
+            ((e.clientX - r.left) / r.width) * 100 + "%",
+          );
+          card.style.setProperty(
+            "--my",
+            ((e.clientY - r.top) / r.height) * 100 + "%",
+          );
+        });
+      });
+
+      function copyEmail() {
+        navigator.clipboard
+          .writeText("clementkraft77160@gmail.com")
+          .then(() => {
+            const toast = document.getElementById("copyToast");
+            const btn = document.getElementById("copyEmailBtn");
+            btn.classList.add("copied");
+            toast.classList.add("show");
+            setTimeout(() => {
+              toast.classList.remove("show");
+              btn.classList.remove("copied");
+            }, 2500);
+          });
+      }
+    </script>
+  </body>
 </html>

@@ -1,0 +1,74 @@
+<!-------------------------------------------->
+<!-- Jeu De La Vie : John Horton Conway     -->
+<!-- Edite par     : KRAFT-VALENTIN Clément -->
+<!-- Version       : 2                      -->
+<!-------------------------------------------->
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Conway Infinite Engine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <h1>Conway Engine</h1>
+
+        <div class="section">
+          <button id="startBtn">Start / Stop</button>
+          <button id="clearBtn">Clear</button>
+        </div>
+
+        <div class="section">
+          <label>Speed</label>
+          <input
+            type="range"
+            id="speedSlider"
+            min="50"
+            max="1000"
+            value="200"
+          />
+        </div>
+
+        <div class="section">
+          <label>Random (%)</label>
+          <input
+            type="number"
+            id="randomPercent"
+            min="1"
+            max="100"
+            value="30"
+          />
+          <button id="randomBtn">Generate</button>
+        </div>
+
+        <div class="section">
+          <label>Patterns</label>
+          <select id="patternSelect">
+            <option value="">-- Select --</option>
+            <option value="glider">Glider</option>
+            <option value="block">Block</option>
+            <option value="blinker">Blinker</option>
+            <option value="canon">Canon</option>
+          </select>
+          <button id="placePatternBtn">Place Pattern</button>
+        </div>
+
+        <p class="info">
+          Drag = Move<br />
+          Scroll = Zoom<br />
+          Ctrl + Click = Toggle Cell<br />
+          Ctrl + C / Ctrl + V<br />
+          Delete = Remove selection
+        </p>
+      </aside>
+
+      <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="engine.js"></script>
+  </body>
+</html>
